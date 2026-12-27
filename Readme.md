@@ -21,3 +21,11 @@ Thanks for reading my messy words! <img src="https://raw.githubusercontent.com/T
 ![Animated Loading Bar](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
 ![Animated Loading Bar](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
 <img width="617" height="381" alt="Image" src="https://github.com/user-attachments/assets/44928da1-e286-4925-9060-3ecbd181208f" />
+
+---
+
+## 💖 Support
+
+이 프로젝트가 도움이 되었다면 [Patreon](https://www.patreon.com/zmxnpquryet)에서 후원할 수 있습니다.
+
+[![Support on Patreon](https://img.shields.io/badge/Patreon-Support-F96854?style=flat-square&logo=patreon&logoColor=white)](https://www.patreon.com/zmxnpquryet)
